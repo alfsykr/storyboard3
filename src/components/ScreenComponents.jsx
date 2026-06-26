@@ -19,24 +19,24 @@ const Facebook = ({ size = 16, className = "" }) => (
 );
 
 // Import Assets
-import coverIllustration from '../assets/cover_illustration.png';
-import atriAvatar from '../assets/atri_avatar.png';
-import buAyuAvatar from '../assets/bu_ayu_avatar.png';
-import singkongRebusImg from '../assets/singkong_rebus.png';
-import browniesSingkongImg from '../assets/brownies_singkong.png';
-import donatSingkongImg from '../assets/donat_singkong.png';
-import boluSingkongImg from '../assets/bolu_singkong.png';
-import cheeseCassavaImg from '../assets/cheese_cassava.png';
-import boluKukusImg from '../assets/bolu_kukus.png';
-import nuggetSingkongImg from '../assets/nugget_singkong.png';
-import comicPanel1 from '../assets/comic_panel_1.png';
-import comicPanel2 from '../assets/comic_panel_2.png';
-import rawCassavaImg from '../assets/raw_cassava.png';
-import purplePotatoImg from '../assets/purple_potato.png';
-import cornFlourImg from '../assets/corn_flour.png';
-import browniesFoodImg from '../assets/brownies_ubi.png';
-import bakpaoFoodImg from '../assets/bakpao_ubi.png';
-import cookiesFoodImg from '../assets/cookies_jagung.png';
+import coverIllustration from '../assets/cover_illustration.webp';
+import atriAvatar from '../assets/atri_avatar.webp';
+import buAyuAvatar from '../assets/bu_ayu_avatar.webp';
+import singkongRebusImg from '../assets/singkong_rebus.webp';
+import browniesSingkongImg from '../assets/brownies_singkong.webp';
+import donatSingkongImg from '../assets/donat_singkong.webp';
+import boluSingkongImg from '../assets/bolu_singkong.webp';
+import cheeseCassavaImg from '../assets/cheese_cassava.webp';
+import boluKukusImg from '../assets/bolu_kukus.webp';
+import nuggetSingkongImg from '../assets/nugget_singkong.webp';
+import comicPanel1 from '../assets/comic_panel_1.webp';
+import comicPanel2 from '../assets/comic_panel_2.webp';
+import rawCassavaImg from '../assets/raw_cassava.webp';
+import purplePotatoImg from '../assets/purple_potato.webp';
+import cornFlourImg from '../assets/corn_flour.webp';
+import browniesFoodImg from '../assets/brownies_ubi.webp';
+import bakpaoFoodImg from '../assets/bakpao_ubi.webp';
+import cookiesFoodImg from '../assets/cookies_jagung.webp';
 
 // Import small SVGs
 import { CheckmarkIcon } from './SVGAssets';
